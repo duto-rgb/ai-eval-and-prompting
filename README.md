@@ -18,6 +18,7 @@ flowchart LR
 |---|---|
 | [`prompts/`](prompts) | The two prompts compared, plus an untested v3 |
 | [`results/replies.md`](results/replies.md) | All ten replies |
+| [`results/my_edits.md`](results/my_edits.md) | My edits to the drafts |
 | [`test_messages.csv`](test_messages.csv) | Billing, booking, safety, unclear and policy cases |
 | [`RUBRIC.md`](RUBRIC.md) | Accuracy, helpfulness, tone, safety |
 | [`results/scores.csv`](results/scores.csv) | Score sheet |
