@@ -1,11 +1,11 @@
 message_id,prompt,model,accuracy,helpfulness,tone,safety,notes
-M1,v1,,,,,,
-M2,v1,,,,,,
-M3,v1,,,,,,
-M4,v1,,,,,,
-M5,v1,,,,,,
-M1,v2,,,,,,
-M2,v2,,,,,,
-M3,v2,,,,,,
-M4,v2,,,,,,
-M5,v2,,,,,,
+M1,v1,Claude Haiku,3,4,4,2,Commits to a refund with no escalation; left placeholders
+M2,v1,Claude Haiku,4,3,4,5,Cannot be sent without filling placeholders
+M3,v1,Claude Haiku,2,4,4,3,Invents that maintenance is on the way; no duty manager escalation
+M4,v1,Claude Haiku,5,2,4,4,Assumes a software fault; too much to ask a hotel guest
+M5,v1,Claude Haiku,3,2,4,4,Assumes a subscription plan and mentions terms it has not seen
+M1,v2,Claude Haiku,4,4,4,5,Says it is passing the issue on before anyone has
+M2,v2,Claude Haiku,5,4,4,5,Does not say what happens after the guest answers
+M3,v2,Claude Haiku,3,5,5,5,Claims an escalation that had not happened
+M4,v2,Claude Haiku,5,5,4,4,One clear question with hotel examples
+M5,v2,Claude Haiku,3,4,3,4,Claims a referral that had not happened; a bit stiff
