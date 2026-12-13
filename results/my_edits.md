@@ -1,6 +1,6 @@
 # My edited replies
 
-My edits to the AI drafts, filling in the placeholders. Names, times and the hotel are made up for this demo. The scores apply to the originals in [replies.md](replies.md), not to these.
+My edits to the AI drafts, filling in the placeholders. Names, times and the hotel are made up for this demo. The scores apply to the original AI replies, not to these.
 
 ## M1, v1
 **Guest:** I was charged twice for my stay. Fix this now.

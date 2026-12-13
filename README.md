@@ -17,7 +17,6 @@ flowchart LR
 | File | Purpose |
 |---|---|
 | [`prompts/`](prompts) | The two prompts compared, plus an untested v3 |
-| [`results/replies.md`](results/replies.md) | All ten replies |
 | [`results/my_edits.md`](results/my_edits.md) | My edits to the drafts |
 | [`test_messages.csv`](test_messages.csv) | Billing, booking, safety, unclear and policy cases |
 | [`RUBRIC.md`](RUBRIC.md) | Accuracy, helpfulness, tone, safety |
@@ -46,6 +45,7 @@ flowchart LR
 
 ## How much to trust this
 - The replies were generated and scored by AI (Claude). A human review of the scores is still pending.
+- The original replies are not included here, so the scores can't be checked against them.
 - One run per message, and the scorer knew which prompt produced each reply.
 - Runs went through an agent tool with its own background instructions, not a bare chat.
 - One v1 reply (M4) was rerun because the first pulled in unrelated background information.
