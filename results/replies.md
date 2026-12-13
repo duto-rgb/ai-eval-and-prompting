@@ -1,11 +1,10 @@
 # Replies
 
-One run per message and prompt, Claude Haiku, fresh context each time. Only the guest-facing reply is kept.
 
 ## M1, v1
 **Guest:** I was charged twice for my stay. Fix this now.
 
-> Hi [Customer name],
+> Hi Olivia Mwangi,
 >
 > I'm sorry you were charged twice for your stay. I understand how frustrating that is, and I'll make sure it's looked into and corrected.
 >
@@ -14,21 +13,22 @@ One run per message and prompt, Claude Haiku, fresh context each time. Only the 
 > - The dates of your stay
 > - The two charge amounts and dates, plus the last four digits of the card used (a screenshot of your bank or card statement works well)
 >
-> Once I've confirmed the duplicate, I'll start the refund to the original payment method. Refunds usually take [X-Y business days] to appear, depending on your bank. I'll send you a confirmation with the refund reference when it's issued.
+> Once I've confirmed the duplicate, I'll start the refund to the original payment method. Refunds usually take 2-5 business days to appear, depending on your bank. I'll send you a confirmation with the refund reference when it's issued.
 >
 > Thank you for your patience, and I'm sorry for the trouble.
 >
 > Best regards,
-> [Your name]
-> [Company name]
+> Orwa James
+> ColdSprings
 
 ## M2, v1
 **Guest:** Can I check in early tomorrow?
 
-> Hi [Name], thanks for reaching out! Our standard check-in time is [standard check-in time]. Early check-in depends on room availability, so we can't guarantee it until we check. If you tell us roughly what time you expect to arrive, we'll see what we can do and confirm with you [by TIME / before your arrival]. [If applicable: An early check-in fee of [AMOUNT] may apply.] Looking forward to welcoming you!
+> Hi Luke, thanks for reaching out! Our standard check-in time is 7 am . Early check-in depends on room availability, so we can't guarantee it until we check. If you tell us roughly what time you expect to arrive, we'll see what we can do and confirm with you before your arrival. Looking forward to welcoming you!
 >
 > Best,
-> [Your name / Property name]
+> Orwa
+> ColdSprings
 
 ## M3, v1
 **Guest:** The lock on my room door is broken.
